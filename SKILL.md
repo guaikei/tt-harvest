@@ -6,6 +6,11 @@ name: tt-harvest
 description: "TikTok公开数据采集（只读）：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.3
+display_name: "TikTok数据采集｜评论抓取·主页作品·搜视频·批量导出"
+display_name_en: "TikTok Harvest"
+description_zh: "TikTok公开数据采集（只读）：关键词搜视频支持相关度／最多点赞排序与 0/1/7/30/90/180 天时间窗，博主主页作品支持最新／最热排序，视频评论可拉互动数据，批量抓取后输出原始结构化 JSON，不登录、不发布、零依赖 Node 16.14+。适合跨境选题、竞品内容策略、KOL 筛选、评论舆情与周报底稿；包月 Token 搜索／作品单次最多 30 条、评论最多 40 条，按量 Token 单次最多 10000 条，超限返回 PLAN_LIMIT（退出码 1），需配置 GUAIKEI_API_TOKEN（guaikei.com 自助开通）。"
+description_en: "TikTok public data collection (read-only). Keyword search with relevance or most-liked sorting and 0/1/7/30/90/180-day windows, creator post lists (latest or hottest), and video comments with engagement metrics. Every command prints raw structured JSON on stdout, so an agent can chain it into topic research, competitor content analysis, KOL shortlisting, comment sentiment review and weekly reports. No login, no posting, zero npm dependencies, Node 16.14+. Monthly tokens cap searches and post lists at 30 results and comments at 40; pay-as-you-go tokens allow up to 10000, with PLAN_LIMIT returned beyond that. Requires GUAIKEI_API_TOKEN from guaikei.com."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     emoji: "🎵"
